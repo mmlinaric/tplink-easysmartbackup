@@ -1,0 +1,13 @@
+# TP-Link Easy Smart Switch Configuration File
+# Copy this file to switches.conf and edit with your switch details
+#
+# Format: IP_ADDRESS:USERNAME:PASSWORD:DESCRIPTION
+# Lines starting with # are comments
+#
+# Example entries:
+
+192.168.0.1:admin:admin:Main Office Switch
+192.168.0.2:admin:password123:Server Room Switch
+
+# Usage:
+# ./tplink-backup.sh --help

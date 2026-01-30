@@ -1,0 +1,17 @@
+# Backup files
+backups/*.cfg
+backups/*.info
+
+# Configuration with credentials
+switches.conf
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
